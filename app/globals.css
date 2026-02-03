@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-cyan: var(--cyan);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  /* Kerala Tourism Official Palette */
+  --background: #F0F8FF;
+  /* Light background */
+  --foreground: #2B2B2B;
+  /* Text dark */
+  --primary: #009A4E;
+  /* Kerala Green */
+  --secondary: #005BAA;
+  /* Kerala Blue */
+  --accent: #FAA61A;
+  /* Kerala Yellow/Orange */
+  --cyan: #0CB7E1;
+  /* Kerala Cyan */
+  --surface: #FFFFFF;
+  /* White for cards */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Keeping it professional and clean even in dark mode preference */
+    --background: #F0F8FF;
+    --foreground: #2B2B2B;
+    --primary: #009A4E;
+    --secondary: #005BAA;
+    --accent: #FAA61A;
+    --cyan: #0CB7E1;
+    --surface: #FFFFFF;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
